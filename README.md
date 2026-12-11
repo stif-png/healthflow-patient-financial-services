@@ -114,4 +114,4 @@ See [docs/database_design.md](docs/database_design.md) for the tables and design
 
 ## License
 
-To be decided.
+[MIT](LICENSE). The data in this repository is synthetic; the license does not make HealthFlow suitable for use with real patient data.

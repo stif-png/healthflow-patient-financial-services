@@ -15,19 +15,19 @@ The project is built in phases. This table is updated as work is finished, and o
 | Phase | What it delivers | Status |
 |---|---|---|
 | 1. Foundation | Repo, environment, PostgreSQL schema, synthetic dataset generator | ✅ Done |
-| 2. Validation engine (Module A) | Missing info, insurance, duplicate and consistency checks, plus a readable report | ✅ Done (49 tests) |
-| 3. Claim risk detection (Module B) | Missing authorization, rule-based risk levels, account priority score | ⚪ Planned |
+| 2. Validation engine (Module A) | Missing info, insurance, duplicate and consistency checks, plus a readable report | ✅ Done |
+| 3. Claim risk detection (Module B) | Missing authorization, filing deadlines, rule-based risk levels, account priority score | ✅ Done |
 | 4. Security (Module D) | Login, role-based access, audit logs, suspicious-activity alerts | ⚪ Planned |
 | 5. Operations dashboard (Module C) | Streamlit KPIs, review queue, filters | ⚪ Planned |
 | 6. Testing and docs | Full test suite, security testing report, architecture diagram | ⚪ Planned |
 | 7. Portfolio presentation | Demo, screenshots, limitations | ⚪ Planned |
 
-Folders for planned phases (`backend/`, `claims/`, `dashboard/`, `security/`) contain placeholder files marked **PLANNED** so the final layout is visible. They do not do anything yet.
+Folders for planned phases (`backend/`, `dashboard/`, `security/`) contain placeholder files marked **PLANNED** so the final layout is visible. They do not do anything yet.
 
 ## Modules
 
 - **A. Record validation (implemented)**: flags missing, inconsistent, expired or duplicate account data and explains why each record was flagged and what to do next. Rules: [docs/validation_rules.md](docs/validation_rules.md).
-- **B. Claim-denial risk (planned)**: classifies issues as Critical, High, Medium or Low using documented rules (no black-box AI), and ranks accounts with a transparent priority score.
+- **B. Claim-denial risk (implemented)**: a simulated pre-submission review. Adds prior-authorization, filing-deadline and prior-denial checks to Module A's findings, classifies each account as Critical, High, Medium or Low using documented rules (no black-box AI), and ranks accounts with a transparent 0 to 100 priority score. Rules and scoring: [docs/claim_risk_rules.md](docs/claim_risk_rules.md).
 - **C. Operations dashboard (planned)**: metrics and charts for supervisors and analysts.
 - **D. Security and access monitoring (planned)**: backend-enforced roles (employee, supervisor, administrator), audit logging, and alerts for unusual activity.
 
@@ -42,12 +42,12 @@ healthflow-patient-financial-services/
 ├── data/             generate_data.py (the one source of synthetic data) and sample_data/
 ├── database/         schema.sql and load_sample_data.sql for PostgreSQL
 ├── validation/       Module A: checks, engine and report (implemented)
-├── claims/           Module B: claim review and risk scoring (planned)
+├── claims/           Module B: claim review, risk scoring and report (implemented)
 ├── security/         Module D: authentication, authorization, audit logging, anomaly detection (planned)
 ├── backend/          FastAPI app (planned)
 ├── dashboard/        Streamlit app (planned)
 ├── tests/            Pytest tests
-├── docs/             Database design, validation rules; architecture, security and testing docs to come
+├── docs/             Database design, validation rules, claim risk rules; architecture, security and testing docs to come
 ├── requirements.txt
 ├── .env.example
 └── .gitignore
@@ -87,6 +87,30 @@ python -m validation.report --limit 0 --csv reports/issues.csv   # every issue, 
 python -m validation.report /tmp/hf_data      # validate any generated folder
 ```
 
+### Run the claim-denial risk report
+
+```bash
+python -m claims.report                       # review queue, highest priority first
+python -m claims.report --limit 0 --csv reports/claim_risk.csv   # every account, one CSV row per issue
+python -m claims.report --as-of 2027-01-15    # pretend it is another day (filing deadlines move)
+```
+
+Example entry:
+
+```
+Account ID: HF-1133   Claim: CLM-30133 (denied)
+Risk level: High   Priority score: severity 30 + extra issues 5 + deadline 0 + exposure 20 = 55
+  Potential issue: Outpatient procedure requires prior authorization, but none is on file (status: 'missing').
+    Rule: MISSING_AUTHORIZATION   Risk level: High
+    Potential consequence: Insurance claim denial or delayed reimbursement.
+    Recommended action: Verify authorization requirements and confirm documentation before claim submission.
+  Potential issue: The payer already denied this claim ('Missing prior authorization').
+    Rule: PRIOR_DENIAL   Risk level: Low
+    Potential consequence: Repeat denial if the original problem is not corrected.
+    Recommended action: Confirm the denial reason has been fixed before resubmitting or appealing.
+  Status: Pending review
+```
+
 The default sample data (seed 42) is committed, so you can browse `data/sample_data/` on GitHub without running anything.
 
 ### Load the data into PostgreSQL (optional)
@@ -105,6 +129,7 @@ See [docs/database_design.md](docs/database_design.md) for the tables and design
 2. **`validation/engine.py`** joins those CSVs into one row per account (the same join a SQL query would do) and runs every check. Single-record checks live in `patient_validation.py` and `insurance_validation.py`; checks that compare records live in `duplicate_detection.py`.
 3. Every finding is an **`Issue`** (`validation/models.py`) with a severity, a plain-English reason and a recommended next step.
 4. **`tests/test_engine_seeded_data.py`** checks the engine against the answer key: every planted error is found and no clean account is flagged, on the committed data and on freshly generated datasets. Missing authorization is planted but deliberately left for Module B.
+5. **`claims/claim_review.py`** (Module B) takes Module A's issues, adds claim-only checks (prior authorization, filing deadline, earlier denials), skips claims that are already paid, and hands each account to **`claims/risk_scoring.py`** for its risk level and priority score. **`tests/test_claims.py`** checks the rules, the score arithmetic and the answer key.
 
 ## Security notes
 

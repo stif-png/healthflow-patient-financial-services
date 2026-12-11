@@ -27,7 +27,7 @@ EXPECTED_RULES = {
 # POSSIBLE_DUPLICATE_PATIENT; a typo in the name hides that one.
 DUPLICATE_REQUIRED = {"POSSIBLE_DUPLICATE_ACCOUNT"}
 DUPLICATE_ALLOWED = DUPLICATE_REQUIRED | {"POSSIBLE_DUPLICATE_PATIENT"}
-# Planted on purpose but checked by Module B (claim risk), not Module A yet.
+# Planted on purpose but checked by Module B (tests/test_claims.py), not Module A.
 MODULE_B_ISSUES = {"missing_authorization"}
 
 

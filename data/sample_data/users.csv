@@ -1,0 +1,10 @@
+user_id,username,password_hash,role,account_status
+1,employee1,,employee,active
+2,employee2,,employee,active
+3,employee3,,employee,active
+4,employee4,,employee,active
+5,employee5,,employee,active
+6,employee6,,employee,disabled
+7,supervisor1,,supervisor,active
+8,supervisor2,,supervisor,active
+9,admin1,,admin,active

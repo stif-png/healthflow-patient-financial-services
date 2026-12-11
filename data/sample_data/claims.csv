@@ -1,0 +1,501 @@
+claim_id,account_id,submission_date,claim_status,authorization_status,claim_amount,denial_reason
+CLM-30001,HF-1001,,not_submitted,not_required,196.07,
+CLM-30002,HF-1002,2026-07-06,paid,approved,881.99,
+CLM-30003,HF-1003,2026-05-07,submitted,not_required,207.43,
+CLM-30004,HF-1004,2026-02-02,pending,approved,1643.61,
+CLM-30005,HF-1005,2026-11-02,pending,not_required,491.88,
+CLM-30006,HF-1006,2026-03-02,submitted,approved,1614.71,
+CLM-30007,HF-1007,2026-10-20,pending,not_required,146.76,
+CLM-30008,HF-1008,2026-12-01,denied,not_required,172.66,Coverage terminated
+CLM-30009,HF-1009,2026-07-02,submitted,not_required,177.19,
+CLM-30010,HF-1010,2026-01-18,denied,approved,4284.63,Missing prior authorization
+CLM-30011,HF-1011,2026-05-04,denied,approved,2758.81,Coverage terminated
+CLM-30012,HF-1012,2026-03-01,pending,not_required,243.66,
+CLM-30013,HF-1013,2026-03-03,submitted,approved,2480.96,
+CLM-30014,HF-1014,2026-08-19,denied,not_required,968.65,Invalid subscriber information
+CLM-30015,HF-1015,2026-04-02,paid,not_required,538.34,
+CLM-30016,HF-1016,2026-02-09,pending,approved,1488.55,
+CLM-30017,HF-1017,,not_submitted,approved,3046.06,
+CLM-30018,HF-1018,2026-01-16,denied,approved,1289.43,Missing prior authorization
+CLM-30019,HF-1019,,not_submitted,not_required,,
+CLM-30020,HF-1020,2026-05-23,denied,not_required,224.99,Invalid subscriber information
+CLM-30021,HF-1021,2026-05-06,submitted,approved,1441.13,
+CLM-30022,HF-1022,2026-07-16,denied,approved,2735.77,Coverage terminated
+CLM-30023,HF-1023,2026-03-22,submitted,approved,3408.15,
+CLM-30024,HF-1024,2026-01-26,denied,not_required,1981.91,Invalid subscriber information
+CLM-30025,HF-1025,,not_submitted,not_required,132.99,
+CLM-30026,HF-1026,2026-10-14,paid,approved,1518.28,
+CLM-30027,HF-1027,2026-11-16,submitted,approved,3592.36,
+CLM-30028,HF-1028,2026-09-08,pending,pending,2164.85,
+CLM-30029,HF-1029,,not_submitted,not_required,2974.17,
+CLM-30030,HF-1030,2026-03-02,denied,not_required,141.59,Missing prior authorization
+CLM-30031,HF-1031,,not_submitted,not_required,213.96,
+CLM-30032,HF-1032,,not_submitted,approved,2244.64,
+CLM-30033,HF-1033,2026-05-24,paid,not_required,1185.64,
+CLM-30034,HF-1034,2026-06-13,denied,approved,1402.15,Missing prior authorization
+CLM-30035,HF-1035,2026-01-13,paid,not_required,3796.73,
+CLM-30036,HF-1036,2026-10-03,denied,approved,2943.70,Coverage terminated
+CLM-30037,HF-1037,2026-08-03,submitted,approved,11878.35,
+CLM-30038,HF-1038,2026-10-11,denied,approved,11518.47,Missing prior authorization
+CLM-30039,HF-1039,2026-11-18,submitted,approved,8006.96,
+CLM-30040,HF-1040,2026-09-15,pending,not_required,174.56,
+CLM-30041,HF-1041,,not_submitted,not_required,2679.45,
+CLM-30042,HF-1042,2026-09-09,paid,approved,2714.33,
+CLM-30043,HF-1043,2026-09-14,submitted,not_required,262.50,
+CLM-30044,HF-1044,2026-04-02,pending,approved,8376.68,
+CLM-30045,HF-1045,2026-12-01,submitted,approved,2630.30,
+CLM-30046,HF-1046,,not_submitted,not_required,87.73,
+CLM-30047,HF-1047,2026-01-31,paid,not_required,349.67,
+CLM-30048,HF-1048,2026-10-25,paid,missing,3025.92,
+CLM-30049,HF-1049,2026-02-14,paid,not_required,7692.03,
+CLM-30050,HF-1050,2026-10-24,pending,not_required,5256.37,
+CLM-30051,HF-1051,,not_submitted,approved,1702.90,
+CLM-30052,HF-1052,2026-05-26,pending,not_required,170.72,
+CLM-30053,HF-1053,2026-09-07,paid,not_required,318.29,
+CLM-30054,HF-1054,2026-06-16,submitted,not_required,253.20,
+CLM-30055,HF-1055,2026-11-02,submitted,approved,2760.01,
+CLM-30056,HF-1056,2026-10-27,submitted,approved,3645.98,
+CLM-30057,HF-1057,,not_submitted,approved,5792.08,
+CLM-30058,HF-1058,2026-07-31,paid,not_required,389.42,
+CLM-30059,HF-1059,2026-10-17,denied,approved,3604.52,Duplicate claim
+CLM-30060,HF-1060,2026-10-26,denied,approved,6347.64,Missing prior authorization
+CLM-30061,HF-1061,2026-05-02,paid,approved,10788.61,
+CLM-30062,HF-1062,2026-01-23,denied,not_required,124.37,Missing prior authorization
+CLM-30063,HF-1063,,not_submitted,not_required,3404.99,
+CLM-30064,HF-1064,2026-11-24,pending,not_required,297.45,
+CLM-30065,HF-1065,,not_submitted,not_required,293.26,
+CLM-30066,HF-1066,2026-02-21,pending,approved,7825.76,
+CLM-30067,HF-1067,2026-12-01,denied,approved,5314.77,Invalid subscriber information
+CLM-30068,HF-1068,2026-05-12,paid,pending,2539.99,
+CLM-30069,HF-1069,2026-02-07,pending,not_required,4749.42,
+CLM-30070,HF-1070,2026-11-08,paid,not_required,148.83,
+CLM-30071,HF-1071,2026-05-29,pending,not_required,177.64,
+CLM-30072,HF-1072,2026-10-30,pending,missing,2892.83,
+CLM-30073,HF-1073,,not_submitted,not_required,4887.72,
+CLM-30074,HF-1074,2026-09-20,paid,approved,1941.85,
+CLM-30075,HF-1075,2026-08-11,pending,not_required,251.16,
+CLM-30076,HF-1076,2026-03-29,submitted,approved,1732.34,
+CLM-30077,HF-1077,2026-03-17,pending,approved,7628.87,
+CLM-30078,HF-1078,2026-08-05,denied,not_required,294.74,Duplicate claim
+CLM-30079,HF-1079,2026-06-08,submitted,not_required,3019.34,
+CLM-30080,HF-1080,2026-09-02,denied,approved,,Missing prior authorization
+CLM-30081,HF-1081,2026-07-30,pending,approved,3779.11,
+CLM-30082,HF-1082,2026-05-12,submitted,not_required,122.13,
+CLM-30083,HF-1083,2026-11-30,paid,approved,10183.39,
+CLM-30084,HF-1084,2026-03-31,pending,approved,8703.77,
+CLM-30085,HF-1085,2026-10-05,denied,approved,1830.07,Invalid subscriber information
+CLM-30086,HF-1086,2026-06-09,submitted,approved,674.02,
+CLM-30087,HF-1087,2026-07-27,denied,approved,10631.01,Missing prior authorization
+CLM-30088,HF-1088,2026-05-23,denied,not_required,,Missing prior authorization
+CLM-30089,HF-1089,2026-11-08,submitted,approved,2190.17,
+CLM-30090,HF-1090,2026-08-06,paid,not_required,235.94,
+CLM-30091,HF-1091,2026-07-31,denied,pending,2827.43,Invalid subscriber information
+CLM-30092,HF-1092,2026-06-10,pending,missing,1819.08,
+CLM-30093,HF-1093,2026-07-04,pending,not_required,277.52,
+CLM-30094,HF-1094,2026-03-14,denied,approved,1386.87,Missing prior authorization
+CLM-30095,HF-1095,2026-03-21,pending,not_required,179.80,
+CLM-30096,HF-1096,2026-01-09,pending,approved,1182.70,
+CLM-30097,HF-1097,2026-08-10,paid,missing,1159.08,
+CLM-30098,HF-1098,2026-06-08,paid,missing,5808.08,
+CLM-30099,HF-1099,2026-06-02,denied,not_required,150.48,Missing prior authorization
+CLM-30100,HF-1100,2026-05-28,paid,approved,1232.06,
+CLM-30101,HF-1101,2026-11-14,paid,not_required,236.23,
+CLM-30102,HF-1102,2026-04-28,paid,approved,9875.70,
+CLM-30103,HF-1103,2026-10-22,pending,pending,3984.82,
+CLM-30104,HF-1104,2026-09-17,pending,not_required,259.38,
+CLM-30105,HF-1105,2026-03-15,denied,approved,3320.17,Coverage terminated
+CLM-30106,HF-1106,2026-07-18,denied,approved,1010.93,Coverage terminated
+CLM-30107,HF-1107,2026-04-17,denied,approved,2549.65,Invalid subscriber information
+CLM-30108,HF-1108,,not_submitted,approved,8956.49,
+CLM-30109,HF-1109,2026-01-24,submitted,approved,2100.65,
+CLM-30110,HF-1110,2026-04-26,denied,not_required,251.12,Missing prior authorization
+CLM-30111,HF-1111,,not_submitted,approved,1513.64,
+CLM-30112,HF-1112,2026-10-11,paid,approved,3787.21,
+CLM-30113,HF-1113,2026-08-17,submitted,not_required,597.76,
+CLM-30114,HF-1114,2026-11-14,pending,not_required,350.11,
+CLM-30115,HF-1115,2026-10-21,submitted,not_required,260.37,
+CLM-30116,HF-1116,2026-06-12,pending,pending,2780.69,
+CLM-30117,HF-1117,,not_submitted,not_required,255.09,
+CLM-30118,HF-1118,2026-11-24,submitted,approved,2915.59,
+CLM-30119,HF-1119,,not_submitted,approved,3255.82,
+CLM-30120,HF-1120,2026-09-23,paid,not_required,130.13,
+CLM-30121,HF-1121,2026-09-08,denied,approved,2797.94,Coverage terminated
+CLM-30122,HF-1122,2026-12-01,pending,approved,3582.48,
+CLM-30123,HF-1123,2026-08-01,submitted,not_required,256.14,
+CLM-30124,HF-1124,2026-09-06,denied,approved,3042.69,Invalid subscriber information
+CLM-30125,HF-1125,2026-01-10,paid,not_required,310.99,
+CLM-30126,HF-1126,2026-07-31,submitted,approved,1809.56,
+CLM-30127,HF-1127,2026-10-25,paid,not_required,347.56,
+CLM-30128,HF-1128,2026-05-17,denied,approved,2054.44,Invalid subscriber information
+CLM-30129,HF-1129,2026-01-31,denied,not_required,132.92,Duplicate claim
+CLM-30130,HF-1130,2026-06-28,paid,approved,1400.07,
+CLM-30131,HF-1131,2026-06-15,submitted,not_required,2468.36,
+CLM-30132,HF-1132,2026-08-26,paid,approved,2026.82,
+CLM-30133,HF-1133,2026-11-17,denied,missing,6548.48,Missing prior authorization
+CLM-30134,HF-1134,,not_submitted,not_required,187.75,
+CLM-30135,HF-1135,2026-08-31,submitted,approved,1101.35,
+CLM-30136,HF-1136,2026-02-02,denied,missing,9767.95,Coverage terminated
+CLM-30137,HF-1137,,not_submitted,not_required,3215.50,
+CLM-30138,HF-1138,2026-07-21,submitted,approved,,
+CLM-30139,HF-1139,2026-03-12,pending,not_required,149.88,
+CLM-30140,HF-1140,2026-10-21,submitted,pending,2720.69,
+CLM-30141,HF-1141,2026-06-01,paid,approved,3424.96,
+CLM-30142,HF-1142,2026-06-13,pending,approved,3887.88,
+CLM-30143,HF-1143,2026-05-30,submitted,approved,1705.47,
+CLM-30144,HF-1144,2026-04-30,denied,approved,2417.76,Duplicate claim
+CLM-30145,HF-1145,2026-06-03,denied,not_required,2987.76,Missing prior authorization
+CLM-30146,HF-1146,,not_submitted,approved,4992.61,
+CLM-30147,HF-1147,2026-06-26,submitted,missing,2338.54,
+CLM-30148,HF-1148,2026-04-12,submitted,not_required,573.00,
+CLM-30149,HF-1149,2026-03-08,paid,approved,6165.30,
+CLM-30150,HF-1150,2026-05-01,pending,approved,2977.65,
+CLM-30151,HF-1151,,not_submitted,approved,11880.99,
+CLM-30152,HF-1152,2026-07-26,pending,missing,2426.96,
+CLM-30153,HF-1153,,not_submitted,approved,11164.18,
+CLM-30154,HF-1154,,not_submitted,approved,3060.87,
+CLM-30155,HF-1155,,not_submitted,approved,6194.22,
+CLM-30156,HF-1156,,not_submitted,not_required,5159.65,
+CLM-30157,HF-1157,2026-11-13,submitted,not_required,177.52,
+CLM-30158,HF-1158,2026-04-12,denied,approved,2567.08,Duplicate claim
+CLM-30159,HF-1159,2026-11-27,submitted,missing,1407.56,
+CLM-30160,HF-1160,2026-02-02,pending,approved,792.46,
+CLM-30161,HF-1161,,not_submitted,approved,5569.32,
+CLM-30162,HF-1162,2026-08-23,pending,pending,4072.99,
+CLM-30163,HF-1163,,not_submitted,not_required,2031.53,
+CLM-30164,HF-1164,2026-06-15,denied,approved,11117.29,Coverage terminated
+CLM-30165,HF-1165,2026-04-23,paid,approved,2042.31,
+CLM-30166,HF-1166,,not_submitted,approved,1002.24,
+CLM-30167,HF-1167,2026-03-23,pending,approved,1929.37,
+CLM-30168,HF-1168,2026-05-12,denied,not_required,6826.71,Duplicate claim
+CLM-30169,HF-1169,2026-11-23,denied,approved,1639.30,Duplicate claim
+CLM-30170,HF-1170,2026-04-03,denied,approved,2662.53,Duplicate claim
+CLM-30171,HF-1171,2026-11-10,denied,approved,3514.36,Coverage terminated
+CLM-30172,HF-1172,2026-01-07,pending,approved,1545.25,Invalid subscriber information
+CLM-30173,HF-1173,2026-01-27,submitted,not_required,2686.26,
+CLM-30174,HF-1174,2026-07-03,denied,approved,985.35,Coverage terminated
+CLM-30175,HF-1175,2026-09-06,paid,not_required,7948.71,
+CLM-30176,HF-1176,2026-02-23,denied,not_required,327.45,Invalid subscriber information
+CLM-30177,HF-1177,,not_submitted,not_required,217.86,
+CLM-30178,HF-1178,2026-05-23,denied,approved,,Coverage terminated
+CLM-30179,HF-1179,2026-03-26,denied,pending,10941.55,Duplicate claim
+CLM-30180,HF-1180,,not_submitted,approved,1612.46,
+CLM-30181,HF-1181,2026-02-14,pending,not_required,246.41,
+CLM-30182,HF-1182,2026-08-01,paid,missing,1755.44,
+CLM-30183,HF-1183,2026-08-05,submitted,approved,3145.88,
+CLM-30184,HF-1184,2026-09-07,pending,not_required,947.03,
+CLM-30185,HF-1185,2026-10-04,paid,approved,4814.34,
+CLM-30186,HF-1186,2026-03-22,submitted,not_required,5770.68,
+CLM-30187,HF-1187,2026-04-03,paid,missing,8241.37,
+CLM-30188,HF-1188,2026-09-24,denied,approved,9634.82,Duplicate claim
+CLM-30189,HF-1189,,not_submitted,not_required,148.76,
+CLM-30190,HF-1190,,not_submitted,approved,8078.05,
+CLM-30191,HF-1191,2026-10-14,paid,not_required,498.45,
+CLM-30192,HF-1192,2026-04-20,submitted,approved,10762.70,
+CLM-30193,HF-1193,2026-06-09,denied,not_required,266.49,Invalid subscriber information
+CLM-30194,HF-1194,2026-02-02,paid,approved,648.69,
+CLM-30195,HF-1195,2026-06-25,denied,pending,909.29,Coverage terminated
+CLM-30196,HF-1196,,not_submitted,approved,2789.47,
+CLM-30197,HF-1197,2026-07-19,denied,approved,1058.09,Duplicate claim
+CLM-30198,HF-1198,2026-12-01,pending,not_required,,
+CLM-30199,HF-1199,2026-01-30,denied,not_required,135.67,Coverage terminated
+CLM-30200,HF-1200,2026-08-04,pending,approved,2862.17,
+CLM-30201,HF-1201,2026-07-20,submitted,approved,2159.65,
+CLM-30202,HF-1202,,not_submitted,approved,1463.90,
+CLM-30203,HF-1203,2026-09-03,submitted,approved,883.93,
+CLM-30204,HF-1204,2026-11-06,pending,approved,2324.01,
+CLM-30205,HF-1205,2026-11-12,paid,not_required,4483.58,
+CLM-30206,HF-1206,2026-05-29,paid,approved,4895.82,
+CLM-30207,HF-1207,2026-02-17,pending,not_required,290.10,
+CLM-30208,HF-1208,2026-10-12,denied,not_required,178.75,Coverage terminated
+CLM-30209,HF-1209,2026-11-03,denied,not_required,1524.95,Duplicate claim
+CLM-30210,HF-1210,,not_submitted,not_required,158.89,
+CLM-30211,HF-1211,2026-10-14,submitted,not_required,303.63,
+CLM-30212,HF-1212,2026-03-17,denied,pending,2869.94,Missing prior authorization
+CLM-30213,HF-1213,2026-01-23,submitted,approved,3345.61,
+CLM-30214,HF-1214,2026-08-22,denied,approved,10183.61,Invalid subscriber information
+CLM-30215,HF-1215,2026-09-25,submitted,not_required,161.35,
+CLM-30216,HF-1216,2026-11-06,submitted,approved,664.45,Duplicate claim
+CLM-30217,HF-1217,2026-03-27,paid,not_required,81.84,
+CLM-30218,HF-1218,2026-03-27,denied,not_required,270.25,Coverage terminated
+CLM-30219,HF-1219,,not_submitted,approved,10112.78,
+CLM-30220,HF-1220,2026-06-29,denied,approved,2028.71,Invalid subscriber information
+CLM-30221,HF-1221,2026-10-24,pending,approved,1321.95,
+CLM-30222,HF-1222,2026-03-25,paid,approved,3131.56,
+CLM-30223,HF-1223,2026-11-27,submitted,not_required,6881.08,
+CLM-30224,HF-1224,2026-10-04,pending,not_required,303.78,
+CLM-30225,HF-1225,2026-01-31,pending,not_required,239.73,
+CLM-30226,HF-1226,2026-06-08,submitted,pending,5694.01,
+CLM-30227,HF-1227,2026-06-24,denied,approved,2934.07,Invalid subscriber information
+CLM-30228,HF-1228,2026-09-21,pending,not_required,200.83,
+CLM-30229,HF-1229,2026-02-21,denied,approved,1045.54,Invalid subscriber information
+CLM-30230,HF-1230,2026-02-16,submitted,not_required,170.05,
+CLM-30231,HF-1231,2026-11-12,pending,pending,8845.40,
+CLM-30232,HF-1232,2026-07-17,submitted,approved,3003.88,
+CLM-30233,HF-1233,2026-05-05,submitted,not_required,300.88,
+CLM-30234,HF-1234,,not_submitted,not_required,7218.40,
+CLM-30235,HF-1235,2026-11-21,paid,approved,1633.84,
+CLM-30236,HF-1236,2026-04-05,paid,approved,2118.62,
+CLM-30237,HF-1237,2026-06-03,pending,not_required,132.08,
+CLM-30238,HF-1238,2026-05-28,paid,approved,1238.01,
+CLM-30239,HF-1239,2026-05-16,denied,not_required,97.70,Coverage terminated
+CLM-30240,HF-1240,,not_submitted,approved,,
+CLM-30241,HF-1241,,not_submitted,approved,9011.70,
+CLM-30242,HF-1242,,not_submitted,approved,3255.19,
+CLM-30243,HF-1243,2026-04-18,pending,not_required,368.33,
+CLM-30244,HF-1244,2026-07-10,submitted,not_required,197.68,
+CLM-30245,HF-1245,,not_submitted,approved,7917.87,
+CLM-30246,HF-1246,2026-07-09,submitted,not_required,147.77,
+CLM-30247,HF-1247,2026-09-09,denied,approved,1031.43,Duplicate claim
+CLM-30248,HF-1248,2026-12-01,submitted,approved,1307.57,
+CLM-30249,HF-1249,2026-10-05,denied,not_required,136.30,Invalid subscriber information
+CLM-30250,HF-1250,2026-03-30,pending,approved,9058.12,
+CLM-30251,HF-1251,2026-10-09,paid,pending,1174.44,
+CLM-30252,HF-1252,2026-07-22,submitted,approved,10002.02,
+CLM-30253,HF-1253,,not_submitted,not_required,490.73,
+CLM-30254,HF-1254,,not_submitted,not_required,145.52,
+CLM-30255,HF-1255,2026-06-02,pending,not_required,5729.61,
+CLM-30256,HF-1256,2026-04-07,pending,approved,3370.60,
+CLM-30257,HF-1257,2026-07-06,denied,approved,7576.40,Duplicate claim
+CLM-30258,HF-1258,2026-04-01,submitted,not_required,,
+CLM-30259,HF-1259,2026-10-26,denied,not_required,3252.09,Missing prior authorization
+CLM-30260,HF-1260,2026-01-28,denied,not_required,243.83,Coverage terminated
+CLM-30261,HF-1261,2026-08-30,paid,approved,3974.83,
+CLM-30262,HF-1262,2026-09-10,paid,approved,2530.92,
+CLM-30263,HF-1263,2026-05-25,denied,not_required,147.45,Missing prior authorization
+CLM-30264,HF-1264,2026-05-23,pending,approved,1700.49,
+CLM-30265,HF-1265,2026-03-17,submitted,not_required,2898.07,
+CLM-30266,HF-1266,2026-06-19,pending,approved,1832.73,
+CLM-30267,HF-1267,2026-01-27,pending,approved,2345.83,
+CLM-30268,HF-1268,2026-02-10,submitted,pending,8736.54,
+CLM-30269,HF-1269,,not_submitted,not_required,295.12,
+CLM-30270,HF-1270,2026-02-18,paid,approved,11360.36,
+CLM-30271,HF-1271,2026-08-26,paid,approved,2296.97,
+CLM-30272,HF-1272,,not_submitted,approved,1711.65,
+CLM-30273,HF-1273,2026-07-18,pending,approved,6326.39,
+CLM-30274,HF-1274,,not_submitted,not_required,5703.06,
+CLM-30275,HF-1275,,not_submitted,not_required,197.65,
+CLM-30276,HF-1276,2026-06-26,paid,not_required,399.71,
+CLM-30277,HF-1277,2026-07-08,paid,not_required,269.85,
+CLM-30278,HF-1278,2026-10-15,denied,not_required,6954.70,Invalid subscriber information
+CLM-30279,HF-1279,2026-04-23,denied,not_required,176.48,Duplicate claim
+CLM-30280,HF-1280,2026-08-14,submitted,approved,2482.18,
+CLM-30281,HF-1281,2026-02-26,pending,not_required,191.34,
+CLM-30282,HF-1282,2026-02-09,paid,approved,3719.35,
+CLM-30283,HF-1283,2026-08-08,paid,not_required,,
+CLM-30284,HF-1284,,not_submitted,approved,3600.79,
+CLM-30285,HF-1285,,not_submitted,approved,10702.10,
+CLM-30286,HF-1286,2026-09-24,pending,not_required,171.63,
+CLM-30287,HF-1287,2026-09-06,submitted,not_required,122.37,
+CLM-30288,HF-1288,2026-10-04,submitted,not_required,3604.66,
+CLM-30289,HF-1289,2026-07-10,denied,approved,4470.72,Invalid subscriber information
+CLM-30290,HF-1290,,not_submitted,approved,6676.38,
+CLM-30291,HF-1291,2026-05-30,denied,approved,3936.54,Missing prior authorization
+CLM-30292,HF-1292,2026-06-03,paid,approved,2874.26,
+CLM-30293,HF-1293,2026-03-22,paid,approved,2463.11,
+CLM-30294,HF-1294,,not_submitted,approved,2383.90,
+CLM-30295,HF-1295,2026-11-09,submitted,not_required,296.79,
+CLM-30296,HF-1296,2026-08-26,submitted,not_required,1027.20,
+CLM-30297,HF-1297,2026-04-25,paid,missing,3705.89,
+CLM-30298,HF-1298,2026-08-08,paid,not_required,196.79,
+CLM-30299,HF-1299,2026-05-30,denied,approved,2018.27,Missing prior authorization
+CLM-30300,HF-1300,2026-07-29,submitted,approved,10247.35,
+CLM-30301,HF-1301,2026-04-12,pending,not_required,510.53,
+CLM-30302,HF-1302,2026-08-17,denied,approved,11607.79,Duplicate claim
+CLM-30303,HF-1303,2026-04-20,pending,approved,11681.19,
+CLM-30304,HF-1304,2026-03-22,pending,not_required,285.05,
+CLM-30305,HF-1305,2026-06-25,submitted,approved,424.50,
+CLM-30306,HF-1306,2026-06-01,pending,not_required,128.27,
+CLM-30307,HF-1307,2026-11-08,denied,approved,617.73,Duplicate claim
+CLM-30308,HF-1308,2026-08-09,paid,approved,2360.45,
+CLM-30309,HF-1309,2026-03-14,denied,approved,8967.08,Duplicate claim
+CLM-30310,HF-1310,2026-03-31,pending,not_required,487.57,
+CLM-30311,HF-1311,,not_submitted,approved,8505.82,
+CLM-30312,HF-1312,2026-03-24,denied,approved,2501.80,Duplicate claim
+CLM-30313,HF-1313,2026-09-18,denied,not_required,198.19,Coverage terminated
+CLM-30314,HF-1314,,not_submitted,not_required,294.67,
+CLM-30315,HF-1315,2026-03-10,paid,not_required,476.75,
+CLM-30316,HF-1316,2026-09-14,denied,approved,2253.39,Duplicate claim
+CLM-30317,HF-1317,2026-08-31,paid,approved,1162.38,
+CLM-30318,HF-1318,2026-08-17,pending,approved,1019.61,
+CLM-30319,HF-1319,2026-02-01,submitted,approved,1927.80,
+CLM-30320,HF-1320,2026-06-08,denied,not_required,520.79,Invalid subscriber information
+CLM-30321,HF-1321,2026-08-03,submitted,not_required,254.05,
+CLM-30322,HF-1322,2026-01-18,submitted,approved,2010.99,Invalid subscriber information
+CLM-30323,HF-1323,2026-02-06,denied,not_required,1270.64,Coverage terminated
+CLM-30324,HF-1324,2026-04-30,paid,not_required,,
+CLM-30325,HF-1325,2026-01-23,denied,not_required,5063.72,Duplicate claim
+CLM-30326,HF-1326,,not_submitted,not_required,224.49,
+CLM-30327,HF-1327,2026-03-01,pending,not_required,231.10,
+CLM-30328,HF-1328,2026-03-04,pending,approved,3301.95,
+CLM-30329,HF-1329,2026-03-25,denied,pending,7591.66,Invalid subscriber information
+CLM-30330,HF-1330,2026-08-01,submitted,approved,3732.03,
+CLM-30331,HF-1331,2026-11-26,pending,approved,1720.92,
+CLM-30332,HF-1332,2026-01-29,pending,not_required,2322.18,
+CLM-30333,HF-1333,2026-05-12,denied,approved,3147.07,Coverage terminated
+CLM-30334,HF-1334,2026-07-20,denied,approved,1099.02,Invalid subscriber information
+CLM-30335,HF-1335,,not_submitted,not_required,7729.76,
+CLM-30336,HF-1336,2026-08-02,paid,approved,3148.87,
+CLM-30337,HF-1337,2026-08-12,paid,not_required,6633.72,
+CLM-30338,HF-1338,2026-11-06,pending,not_required,210.52,
+CLM-30339,HF-1339,2026-02-20,paid,approved,2961.25,
+CLM-30340,HF-1340,2026-01-11,paid,not_required,1613.66,
+CLM-30341,HF-1341,2026-06-19,submitted,approved,2050.36,
+CLM-30342,HF-1342,2026-10-08,denied,not_required,307.59,Duplicate claim
+CLM-30343,HF-1343,2026-05-11,denied,approved,4666.11,Invalid subscriber information
+CLM-30344,HF-1344,2026-11-09,denied,not_required,4087.27,Invalid subscriber information
+CLM-30345,HF-1345,2026-06-20,pending,approved,3275.70,
+CLM-30346,HF-1346,2026-09-15,submitted,not_required,339.34,
+CLM-30347,HF-1347,2026-09-18,submitted,not_required,338.73,
+CLM-30348,HF-1348,2026-08-31,paid,approved,1806.17,
+CLM-30349,HF-1349,2026-02-01,paid,missing,8390.00,
+CLM-30350,HF-1350,2026-08-25,submitted,approved,1101.05,
+CLM-30351,HF-1351,2026-02-28,pending,not_required,266.32,
+CLM-30352,HF-1352,,not_submitted,approved,7454.47,
+CLM-30353,HF-1353,,not_submitted,not_required,134.04,
+CLM-30354,HF-1354,,not_submitted,approved,7913.50,
+CLM-30355,HF-1355,2026-06-30,paid,not_required,265.77,
+CLM-30356,HF-1356,2026-03-02,paid,approved,2980.30,
+CLM-30357,HF-1357,,not_submitted,approved,1018.53,
+CLM-30358,HF-1358,2026-02-25,denied,missing,10022.46,Missing prior authorization
+CLM-30359,HF-1359,2026-10-08,paid,approved,4817.23,
+CLM-30360,HF-1360,2026-05-01,submitted,approved,3777.07,
+CLM-30361,HF-1361,2026-07-04,paid,not_required,7047.57,
+CLM-30362,HF-1362,,not_submitted,pending,2703.19,
+CLM-30363,HF-1363,,not_submitted,approved,,
+CLM-30364,HF-1364,,not_submitted,approved,596.84,
+CLM-30365,HF-1365,2026-08-26,submitted,approved,781.44,
+CLM-30366,HF-1366,2026-09-13,denied,approved,1663.98,Duplicate claim
+CLM-30367,HF-1367,2026-03-28,submitted,approved,6288.71,
+CLM-30368,HF-1368,,not_submitted,not_required,277.32,
+CLM-30369,HF-1369,2026-06-30,denied,approved,2545.34,Missing prior authorization
+CLM-30370,HF-1370,2026-11-02,denied,approved,1509.06,Duplicate claim
+CLM-30371,HF-1371,,not_submitted,approved,1416.12,
+CLM-30372,HF-1372,,not_submitted,approved,1773.21,
+CLM-30373,HF-1373,2026-09-15,paid,approved,1220.73,
+CLM-30374,HF-1374,2026-04-21,paid,not_required,241.69,
+CLM-30375,HF-1375,2026-03-04,pending,not_required,228.15,
+CLM-30376,HF-1376,2026-03-08,submitted,not_required,149.01,
+CLM-30377,HF-1377,2026-08-27,denied,not_required,326.42,Missing prior authorization
+CLM-30378,HF-1378,2026-09-15,pending,not_required,237.27,
+CLM-30379,HF-1379,2026-03-11,pending,not_required,273.86,
+CLM-30380,HF-1380,2026-08-24,pending,not_required,137.22,
+CLM-30381,HF-1381,2026-08-08,submitted,not_required,7512.46,
+CLM-30382,HF-1382,2026-01-19,denied,not_required,377.39,Coverage terminated
+CLM-30383,HF-1383,,not_submitted,not_required,269.19,
+CLM-30384,HF-1384,2026-07-24,paid,pending,2746.64,
+CLM-30385,HF-1385,2026-05-30,denied,not_required,191.34,Coverage terminated
+CLM-30386,HF-1386,,not_submitted,approved,842.17,
+CLM-30387,HF-1387,2026-06-15,submitted,not_required,237.65,
+CLM-30388,HF-1388,2026-07-07,submitted,not_required,202.91,
+CLM-30389,HF-1389,2026-03-22,paid,approved,1098.40,
+CLM-30390,HF-1390,2026-05-14,paid,approved,5895.93,
+CLM-30391,HF-1391,2026-07-16,submitted,approved,3031.13,
+CLM-30392,HF-1392,2026-11-20,submitted,not_required,95.70,
+CLM-30393,HF-1393,2026-04-08,paid,not_required,2038.48,
+CLM-30394,HF-1394,2026-09-14,submitted,approved,2423.37,
+CLM-30395,HF-1395,,not_submitted,not_required,175.28,
+CLM-30396,HF-1396,2026-09-17,paid,not_required,,
+CLM-30397,HF-1397,2026-03-29,paid,approved,1301.61,
+CLM-30398,HF-1398,2026-05-23,pending,not_required,3479.63,
+CLM-30399,HF-1399,2026-08-18,submitted,not_required,4095.66,
+CLM-30400,HF-1400,,not_submitted,approved,9566.27,
+CLM-30401,HF-1401,2026-04-26,pending,not_required,168.64,
+CLM-30402,HF-1402,2026-04-26,submitted,approved,3320.02,
+CLM-30403,HF-1403,2026-08-24,pending,not_required,339.71,
+CLM-30404,HF-1404,2026-07-21,paid,not_required,189.45,
+CLM-30405,HF-1405,2026-11-18,denied,not_required,348.93,Duplicate claim
+CLM-30406,HF-1406,2026-07-31,pending,not_required,336.11,
+CLM-30407,HF-1407,2026-08-02,denied,not_required,400.46,Missing prior authorization
+CLM-30408,HF-1408,2026-02-20,denied,not_required,220.61,Duplicate claim
+CLM-30409,HF-1409,2026-03-19,paid,pending,1041.72,
+CLM-30410,HF-1410,2026-07-18,submitted,approved,2364.01,
+CLM-30411,HF-1411,2026-09-28,submitted,not_required,6302.82,
+CLM-30412,HF-1412,2026-06-09,submitted,approved,2580.39,
+CLM-30413,HF-1413,,not_submitted,not_required,6769.47,
+CLM-30414,HF-1414,,not_submitted,approved,4477.95,
+CLM-30415,HF-1415,,not_submitted,not_required,3220.81,
+CLM-30416,HF-1416,,not_submitted,approved,2337.56,
+CLM-30417,HF-1417,,not_submitted,not_required,7925.91,
+CLM-30418,HF-1418,2026-03-20,pending,not_required,4645.88,
+CLM-30419,HF-1419,2026-07-28,denied,not_required,333.58,Duplicate claim
+CLM-30420,HF-1420,,not_submitted,not_required,5503.52,
+CLM-30421,HF-1421,2026-03-12,submitted,not_required,269.18,
+CLM-30422,HF-1422,2026-11-23,submitted,approved,3033.80,
+CLM-30423,HF-1423,2026-02-06,paid,not_required,177.42,
+CLM-30424,HF-1424,2026-04-08,paid,not_required,483.13,
+CLM-30425,HF-1425,2026-12-01,pending,not_required,154.02,
+CLM-30426,HF-1426,2026-07-15,submitted,approved,1612.18,
+CLM-30427,HF-1427,,not_submitted,approved,1909.16,
+CLM-30428,HF-1428,,not_submitted,not_required,597.88,
+CLM-30429,HF-1429,2026-05-02,pending,approved,820.64,
+CLM-30430,HF-1430,2026-01-23,denied,not_required,1087.60,Coverage terminated
+CLM-30431,HF-1431,2026-02-28,pending,approved,2242.45,
+CLM-30432,HF-1432,2026-04-20,denied,not_required,135.44,Coverage terminated
+CLM-30433,HF-1433,2026-01-28,denied,not_required,153.68,Invalid subscriber information
+CLM-30434,HF-1434,2026-02-02,pending,approved,2811.44,
+CLM-30435,HF-1435,2026-03-29,paid,approved,2833.38,
+CLM-30436,HF-1436,,not_submitted,approved,2219.80,
+CLM-30437,HF-1437,2026-12-01,paid,not_required,4850.92,
+CLM-30438,HF-1438,2026-12-01,denied,not_required,4422.85,Missing prior authorization
+CLM-30439,HF-1439,2026-07-20,denied,not_required,320.66,Coverage terminated
+CLM-30440,HF-1440,,not_submitted,approved,3701.89,
+CLM-30441,HF-1441,2026-06-18,denied,not_required,91.15,Missing prior authorization
+CLM-30442,HF-1442,2026-02-17,paid,not_required,200.66,
+CLM-30443,HF-1443,2026-02-19,submitted,approved,3308.95,
+CLM-30444,HF-1444,2026-10-26,paid,not_required,143.83,
+CLM-30445,HF-1445,,not_submitted,approved,2065.69,
+CLM-30446,HF-1446,2026-06-10,denied,not_required,4190.87,Duplicate claim
+CLM-30447,HF-1447,2026-11-03,paid,approved,1691.36,
+CLM-30448,HF-1448,,not_submitted,not_required,198.26,
+CLM-30449,HF-1449,,not_submitted,not_required,137.82,
+CLM-30450,HF-1450,2026-02-03,denied,approved,3283.96,Invalid subscriber information
+CLM-30451,HF-1451,2026-02-15,pending,not_required,4253.54,
+CLM-30452,HF-1452,2026-11-14,submitted,not_required,313.46,
+CLM-30453,HF-1453,,not_submitted,not_required,216.28,
+CLM-30454,HF-1454,2026-11-27,paid,not_required,348.65,
+CLM-30455,HF-1455,2026-04-12,submitted,not_required,6029.99,
+CLM-30456,HF-1456,2026-06-02,pending,not_required,7145.04,
+CLM-30457,HF-1457,,not_submitted,not_required,4719.20,
+CLM-30458,HF-1458,2026-03-12,pending,approved,2891.29,
+CLM-30459,HF-1459,2026-01-21,pending,not_required,151.17,
+CLM-30460,HF-1460,2026-11-17,paid,approved,8125.78,
+CLM-30461,HF-1461,2026-08-11,pending,not_required,160.52,
+CLM-30462,HF-1462,2026-07-26,pending,missing,1362.25,
+CLM-30463,HF-1463,2026-07-08,denied,approved,2777.21,Coverage terminated
+CLM-30464,HF-1464,,not_submitted,approved,1334.55,
+CLM-30465,HF-1465,2026-10-30,paid,approved,3539.98,
+CLM-30466,HF-1466,,not_submitted,approved,1938.39,
+CLM-30467,HF-1467,2026-08-11,submitted,missing,1863.72,
+CLM-30468,HF-1468,,not_submitted,not_required,4839.13,
+CLM-30469,HF-1469,2026-06-13,denied,not_required,220.16,Missing prior authorization
+CLM-30470,HF-1470,,not_submitted,not_required,193.07,
+CLM-30471,HF-1471,2026-06-13,paid,approved,7636.92,
+CLM-30472,HF-1472,2026-11-15,submitted,approved,3691.38,
+CLM-30473,HF-1473,2026-08-02,pending,approved,8915.57,
+CLM-30474,HF-1474,2026-08-07,submitted,not_required,400.83,
+CLM-30475,HF-1475,2026-05-25,paid,approved,2338.34,
+CLM-30476,HF-1476,2026-11-12,paid,not_required,4483.58,
+CLM-30477,HF-1477,2026-04-18,pending,not_required,368.33,
+CLM-30478,HF-1478,2026-01-10,paid,not_required,310.99,
+CLM-30479,HF-1479,2026-06-28,paid,approved,1400.07,
+CLM-30480,HF-1480,2026-07-16,submitted,approved,3031.13,
+CLM-30481,HF-1481,2026-08-18,submitted,not_required,4095.66,
+CLM-30482,HF-1482,2026-12-01,submitted,approved,1307.57,
+CLM-30483,HF-1483,2026-05-29,paid,approved,4895.82,
+CLM-30484,HF-1484,,not_submitted,approved,3060.87,
+CLM-30485,HF-1485,2026-05-06,submitted,approved,1441.13,
+CLM-30486,HF-1486,2026-09-23,paid,not_required,130.13,
+CLM-30487,HF-1487,2026-01-28,denied,not_required,243.83,Coverage terminated
+CLM-30488,HF-1488,2026-10-27,submitted,approved,3645.98,
+CLM-30489,HF-1489,2026-06-01,pending,not_required,128.27,
+CLM-30490,HF-1490,,not_submitted,approved,10112.78,
+CLM-30491,HF-1491,2026-05-12,denied,approved,3147.07,Coverage terminated
+CLM-30492,HF-1492,2026-07-20,denied,approved,1099.02,Invalid subscriber information
+CLM-30493,HF-1493,2026-04-02,paid,not_required,538.34,
+CLM-30494,HF-1494,2026-08-08,paid,not_required,196.79,
+CLM-30495,HF-1495,2026-02-20,paid,approved,2961.25,
+CLM-30496,HF-1496,2026-06-09,submitted,approved,674.02,
+CLM-30497,HF-1497,2026-02-09,paid,approved,3719.35,
+CLM-30498,HF-1498,,not_submitted,approved,1909.16,
+CLM-30499,HF-1499,2026-06-08,denied,not_required,520.79,Invalid subscriber information
+CLM-30500,HF-1500,2026-12-01,denied,approved,5314.77,Invalid subscriber information

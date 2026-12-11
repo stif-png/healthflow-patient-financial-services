@@ -1,0 +1,24 @@
+# HealthFlow dependencies. Versions are pinned to a compatible range so the
+# project installs the same way on any machine. Python 3.11+ recommended.
+
+# --- Backend API (Module D security + REST API) ---
+fastapi>=0.167,<0.168
+uvicorn[standard]>=0.56,<0.57      # server that runs the FastAPI app
+pydantic>=2.14,<3                  # request/response validation
+
+# --- Database (PostgreSQL) ---
+sqlalchemy>=2.1,<2.2               # parameterized queries + table models
+psycopg[binary]>=3.3,<3.4          # PostgreSQL driver
+
+# --- Data + dashboard ---
+pandas>=3.1,<3.2                   # validation, duplicate detection, reporting
+streamlit>=1.68,<1.69              # dashboard UI
+
+# --- Config ---
+python-dotenv>=1.2,<1.3            # loads settings from .env (secrets never in code)
+
+# --- Testing ---
+pytest>=9.2,<10
+httpx>=0.29,<0.30                  # needed by FastAPI's TestClient
+
+# Added later, when Phase 4 (security) starts: a password-hashing library.

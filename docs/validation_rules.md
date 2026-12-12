@@ -7,8 +7,8 @@ explanation of *why* it was flagged, a recommended action, and a status
 
 Severities follow the project brief: **High** = likely to cause a processing
 problem, **Medium** = incomplete or inconsistent information requiring review.
-No rule in this milestone is Critical or Low yet; those arrive with the claim
-risk engine (Module B).
+No Module A rule is Critical or Low; Module B adds those levels
+([claim_risk_rules.md](claim_risk_rules.md)).
 
 | Rule ID | Category | Severity | Fires when | Code |
 |---|---|---|---|---|
@@ -56,8 +56,7 @@ risk engine (Module B).
 
 ## Planned, not implemented yet
 
-- Missing prior authorization and documentation indicators (Module B). The
-  generator already plants 7% missing-authorization cases; the answer-key test
-  checks that Module A leaves them alone until Module B handles them.
+- Missing prior authorization is handled by Module B, not here: see
+  [claim_risk_rules.md](claim_risk_rules.md). The answer-key test checks that
+  Module A leaves those planted cases alone.
 - Mismatches between account and separate insurance records (needs the PostgreSQL schema).
-- Risk scoring and prioritization (Module B).

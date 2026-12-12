@@ -151,6 +151,15 @@ def make_clean_record(rng: random.Random, n: int) -> dict:
     if claim_status != "not_submitted":
         submitted = service_date + timedelta(days=rng.randint(1, 20))
         submitted = min(submitted, TODAY)
+    else:
+        # A claim nobody has sent yet is normally for a recent visit. Move this
+        # visit (and its coverage window with it) to 0-99 days before TODAY, so
+        # a few claims sit near or past the simulated 90-day filing deadline
+        # that Module B checks. The shift is computed, not drawn from rng, so
+        # every other record for the same seed stays exactly the same.
+        days_ago = service_date.toordinal() % 100
+        shift = (TODAY - timedelta(days=days_ago)) - service_date
+        service_date, cov_start, cov_end = (d + shift for d in (service_date, cov_start, cov_end))
 
     patient = {
         "patient_id": patient_id,

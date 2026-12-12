@@ -53,7 +53,9 @@ CREATE TABLE patient_accounts (
                                                       'resolved', 'closed')),
     total_charge            NUMERIC(12,2) CHECK (total_charge >= 0),
     outstanding_balance     NUMERIC(12,2) CHECK (outstanding_balance >= 0),
-    created_at              TIMESTAMP     NOT NULL DEFAULT now()
+    created_at              TIMESTAMP     NOT NULL DEFAULT now(),
+    resolved_at             TIMESTAMP,                  -- set when status becomes resolved/closed
+    CHECK (resolved_at IS NULL OR resolved_at >= created_at)
 );
 CREATE INDEX idx_accounts_patient      ON patient_accounts (patient_id);
 CREATE INDEX idx_accounts_service_date ON patient_accounts (service_date);

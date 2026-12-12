@@ -15,7 +15,7 @@ All data is synthetic. This is a learning/portfolio design, not a production or 
 ## Tables
 
 - **patients**: one fictional person. `date_of_birth` is nullable because a missing DOB is one of the planted errors.
-- **patient_accounts**: one billable visit per row, linked to a patient. Holds charge, balance, status and whether the service needs prior authorization.
+- **patient_accounts**: one billable visit per row, linked to a patient. Holds charge, balance, status, whether the service needs prior authorization, and `resolved_at` (when a resolved or closed account was finished; used for the dashboard's average time to resolve).
 - **insurance**: coverage on file for a patient (provider, policy number, subscriber, coverage dates).
 - **claims**: the bill to the insurer for an account, with claim and authorization status.
 - **users**: staff logins with role `employee`, `supervisor` or `admin`.

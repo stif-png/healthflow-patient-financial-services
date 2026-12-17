@@ -9,8 +9,10 @@ All data is synthetic. This is a learning/portfolio design, not a production or 
 | `data/generate_data.py` (500 fictional accounts, planted errors) | Implemented |
 | `database/schema.sql` (8 tables, keys, checks, indexes) | Implemented, loads cleanly on PostgreSQL 16 |
 | `database/load_sample_data.sql` | Implemented |
-| `validation_issues`, `audit_logs`, `account_review_history` rows | Planned (filled by the validation, security and review modules) |
-| Password hashing for `users` | Planned (authentication module) |
+| `users.work_start` / `work_end` (configured working hours) | Implemented, used by the outside-hours alert |
+| `audit_logs.action` and `audit_logs.source` columns | Implemented in the schema; the API writes the same fields to `logs/audit_log.jsonl` today |
+| Password hashing for `users` | Implemented in the API (Argon2id, in memory); `users.csv` deliberately has no hashes. See [security_design.md](security_design.md) |
+| `validation_issues`, `audit_logs`, `account_review_history` rows | Planned (the API keeps these in memory or in a file for now) |
 
 ## Tables
 
@@ -18,9 +20,9 @@ All data is synthetic. This is a learning/portfolio design, not a production or 
 - **patient_accounts**: one billable visit per row, linked to a patient. Holds charge, balance, status, whether the service needs prior authorization, and `resolved_at` (when a resolved or closed account was finished; used for the dashboard's average time to resolve).
 - **insurance**: coverage on file for a patient (provider, policy number, subscriber, coverage dates).
 - **claims**: the bill to the insurer for an account, with claim and authorization status.
-- **users**: staff logins with role `employee`, `supervisor` or `admin`.
+- **users**: staff logins with role `employee`, `supervisor` or `admin`, account status (`active`, `disabled`, `locked`) and configured working hours.
 - **validation_issues**: problems the validation engine finds, with severity Critical/High/Medium/Low.
-- **audit_logs**: append-only record of who did what and when.
+- **audit_logs**: append-only record of who did what, when, from where, and whether it worked. `event_details` holds allow-listed details only, never patient values.
 - **account_review_history**: each status change a reviewer makes, with notes.
 
 ## Key decisions

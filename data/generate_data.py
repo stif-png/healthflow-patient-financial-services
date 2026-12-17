@@ -400,18 +400,24 @@ def build_dataset(n_accounts: int, seed: int) -> Dataset:
         table.sort(key=lambda row: next(iter(row.values())))
     data.planted.sort(key=lambda row: row["account_id"])
 
-    # A few staff accounts for the security module. Passwords are NOT set here;
-    # the authentication module will hash real passwords later.
+    # A few staff accounts for the security module (Module D). Passwords are
+    # NOT set here: a hash of a password everyone knows would be as good as the
+    # password. security/authentication.py hashes a local demo password from
+    # .env at startup instead. work_start/work_end are each user's configured
+    # working hours; employee5 works an overnight shift (22:00-06:00).
     staff = [("employee", 6), ("supervisor", 2), ("admin", 1)]
     uid = 1
     for role, how_many in staff:
         for i in range(how_many):
+            night_shift = role == "employee" and i == 4
             data.users.append({
                 "user_id": uid,
                 "username": f"{role}{i + 1}",
                 "password_hash": "",
                 "role": role,
                 "account_status": "disabled" if (role == "employee" and i == 5) else "active",
+                "work_start": "22:00" if night_shift else ("06:00" if role == "admin" else "07:00"),
+                "work_end": "06:00" if night_shift else ("20:00" if role == "admin" else "19:00"),
             })
             uid += 1
     return data

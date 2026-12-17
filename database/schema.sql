@@ -35,6 +35,8 @@ CREATE TABLE users (
     role            VARCHAR(20)  NOT NULL CHECK (role IN ('employee', 'supervisor', 'admin')),
     account_status  VARCHAR(20)  NOT NULL DEFAULT 'active'
                     CHECK (account_status IN ('active', 'disabled', 'locked')),
+    work_start      TIME         NOT NULL DEFAULT '07:00',   -- configured working hours, used by
+    work_end        TIME         NOT NULL DEFAULT '19:00',   -- the outside-hours alert (Module D)
     created_at      TIMESTAMP    NOT NULL DEFAULT now()
 );
 
@@ -122,11 +124,13 @@ CREATE INDEX idx_issues_open     ON validation_issues (severity) WHERE resolutio
 CREATE TABLE audit_logs (
     log_id          BIGSERIAL    PRIMARY KEY,
     user_id         INTEGER      REFERENCES users (user_id),    -- NULL for failed logins by unknown users
-    event_type      VARCHAR(50)  NOT NULL,                      -- e.g. login, view_account, update_status
+    event_type      VARCHAR(50)  NOT NULL,                      -- e.g. login, account_viewed, account_updated
     timestamp       TIMESTAMP    NOT NULL DEFAULT now(),
     account_id      VARCHAR(20)  REFERENCES patient_accounts (account_id),
     event_status    VARCHAR(20)  NOT NULL CHECK (event_status IN ('success', 'failure', 'denied')),
-    event_details   TEXT
+    action          VARCHAR(200),                              -- e.g. PATCH /accounts/HF-1001/status
+    source          VARCHAR(200),                              -- client address
+    event_details   TEXT                                       -- allow-listed details as JSON, no patient values
 );
 CREATE INDEX idx_audit_user_time ON audit_logs (user_id, timestamp);
 CREATE INDEX idx_audit_account   ON audit_logs (account_id);

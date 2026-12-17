@@ -9,7 +9,7 @@
 \copy patient_accounts (account_id, patient_id, service_date, billing_code, service_description, requires_authorization, account_status, total_charge, outstanding_balance, created_at, resolved_at) FROM 'data/sample_data/accounts.csv' CSV HEADER NULL ''
 \copy insurance FROM 'data/sample_data/insurance.csv' CSV HEADER NULL ''
 \copy claims FROM 'data/sample_data/claims.csv' CSV HEADER NULL ''
-\copy users (user_id, username, password_hash, role, account_status) FROM 'data/sample_data/users.csv' CSV HEADER NULL ''
+\copy users (user_id, username, password_hash, role, account_status, work_start, work_end) FROM 'data/sample_data/users.csv' CSV HEADER NULL ''
 
 -- users.user_id is SERIAL; we inserted explicit ids, so move the counter past them.
 SELECT setval('users_user_id_seq', (SELECT max(user_id) FROM users));

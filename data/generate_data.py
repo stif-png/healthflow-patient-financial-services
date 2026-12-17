@@ -180,6 +180,7 @@ def make_clean_record(rng: random.Random, n: int) -> dict:
         "total_charge": f"{total:.2f}",
         "outstanding_balance": f"{balance:.2f}",
         "created_at": datetime.combine(service_date, datetime.min.time()).isoformat(),
+        "resolved_at": "",  # filled in by add_resolution_dates() for finished accounts
     }
     insurance = {
         "insurance_id": f"INS-{20000 + n}",
@@ -327,6 +328,29 @@ def avoid_accidental_twins(records: list[dict]) -> None:
         seen.add((p["first_name"], p["last_name"], dob))
 
 
+RESOLVED_STATUSES = ("resolved", "closed")
+
+
+def add_resolution_dates(records: list[dict]) -> None:
+    """
+    Give every resolved or closed account the date it was finished, so the
+    dashboard can show average time to resolve. The number of days (1-45) is
+    computed from the account number, not drawn from rng, so every other value
+    for a given seed stays exactly the same as before this column existed.
+    A resolution date never goes past TODAY.
+    """
+    for rec in records:
+        a = rec["account"]
+        if a["account_status"] not in RESOLVED_STATUSES:
+            a["resolved_at"] = ""
+            continue
+        created = datetime.fromisoformat(a["created_at"])
+        n = int(a["account_id"].split("-")[1])
+        days = 1 + (n * 7) % 45
+        a["resolved_at"] = min(created + timedelta(days=days),
+                               datetime.combine(TODAY, datetime.min.time())).isoformat()
+
+
 # ---------------------------------------------------------------------------
 # 6. Put it all together.
 # ---------------------------------------------------------------------------
@@ -365,6 +389,7 @@ def build_dataset(n_accounts: int, seed: int) -> Dataset:
                              "detail": f"likely duplicate of {orig['account']['account_id']}",
                              "related_account_id": orig["account"]["account_id"]})
 
+    add_resolution_dates(records)
     rng.shuffle(records)  # so problems are not clumped at the end of the file
     for rec in records:
         data.patients.append(rec["patient"])
